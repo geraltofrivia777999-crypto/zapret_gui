@@ -1,0 +1,17 @@
+ubisoft.com
+ubi.com
+ubisoft-connect.com
+ubisoftconnect.com
+uplaypc.s3.amazonaws.com
+static3.cdn.ubi.com
+ubisoft-avatars.akamaized.net
+steampowered.com
+steamcommunity.com
+store.steampowered.com
+steamstatic.com
+steamcdn-a.akamaihd.net
+steamcontent.com
+steamgames.com
+steamusercontent.com
+valve.net
+valvesoftware.com
